@@ -33,7 +33,6 @@ def init_db():  # Keep as sync for initialization
             print("Database initialized successfully with write access")
     except Exception as e:
         print(f"Database initialization error: {e}")
-        raise
 
 # Initialize database synchronously at module load
 init_db()
